@@ -32,7 +32,7 @@ You'll want to include the `hvn3-engine\hvn3\include` folder (or `hvn3-engine-ma
 
 ### Linker
 
-Lastly, we need to set the linker settings to link to the `hvn3.lib` library we compiled earlier.
+Lastly, you need to set the linker settings to link to the `hvn3.lib` library you compiled earlier.
 
 Under `Linker > General`, you need to add the library directory to `Additional Library Directories`. The directory you add here depends on your build configuration. For example:
 
